@@ -77,7 +77,6 @@ This project is a full-stack social media web application 🌐 that has been dev
 #### **How to run this application**
 
 - Make sure MongoDB is running on your system or online.
-- Clone this repository
 - Open command line in the cloned folder,
     - To install dependencies for frontend , run  `npm install` in `/client` folder.
     - To run frontend type command `npm start` in `/client` folder.
